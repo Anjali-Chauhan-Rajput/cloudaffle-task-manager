@@ -1,16 +1,38 @@
-# React + Vite
+# CloudAffle — Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive task management application built with React and Vite. 
+Designed to help users organize, track, and manage daily tasks efficiently.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-18-blue)
+![Vite](https://img.shields.io/badge/Vite-5-purple)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38bdf8)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+CloudAffle Task Manager provides a clean and intuitive interface for managing tasks across different stages — To Do, In Progress, and Completed. It includes user authentication screens, task filtering, and a structured dashboard layout.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Authentication:** Login and Signup pages with clean UI
+- **Task Dashboard:** View tasks categorized as Todo, In Progress, and Completed
+- **Task Counter:** Real-time count of tasks by status
+- **Filtering & Sorting:** FilterBar and OrderSelect for easy task management
+- **Task Sidebar:** User Profile, Create Task Form, and Logout in one place
+- **Responsive Layout:** Optimized for desktop and mobile
+- **Reusable UI Components:** Built with shadcn/ui
+
+## Tech Stack
+
+| Technology | Purpose |
+| --- | --- |
+| React 18 | Frontend Library |
+| Vite | Build Tool |
+| React Router | Client-side Routing |
+| Tailwind CSS | Styling |
+| shadcn/ui | UI Components |
+| JavaScript (ES6+) | Programming Language |
+
+## Project Structure
